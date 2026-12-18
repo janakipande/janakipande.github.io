@@ -107,6 +107,64 @@ nav_order: 6
 <div class="video-list">
 
   <a class="video-card"
+     href="https://www.youtube.com/watch?v=EoLlElxDPSQ"
+     target="_blank"
+     rel="noopener">
+
+    <div class="video-card-content">
+
+      <p class="video-card-type">
+        INTERVIEW
+      </p>
+
+      <p class="video-card-title">
+        T-37—fixating on one captured tiger hides a larger ecological crisis
+      </p>
+
+      <p class="video-card-description">
+        Veteran conservationist Dr M. K. Ranjitsinh and wildlife biologist Dr Ravi Chellam on tiger T-37’s recapture, stress, and shrinking habitats.
+      </p>
+
+    </div>
+
+    <img
+      class="video-card-image"
+      src="https://img.youtube.com/vi/EoLlElxDPSQ/hqdefault.jpg"
+      alt="Interview on tiger T-37 with Dr M. K. Ranjitsinh and Dr Ravi Chellam">
+
+  </a>
+
+
+  <a class="video-card"
+     href="https://www.youtube.com/watch?v=-d-5fiWAAmA"
+     target="_blank"
+     rel="noopener">
+
+    <div class="video-card-content">
+
+      <p class="video-card-type">
+        GROUND REPORT
+      </p>
+
+      <p class="video-card-title">
+        Gujarat plans India’s largest deep-sea waste pipeline—Surat’s fishermen are skeptical
+      </p>
+
+      <p class="video-card-description">
+        Inside the Rs 5,500-crore Surat Cluster Deep Sea Project to pipe 650 million litres of treated wastewater daily into the Arabian Sea.
+      </p>
+
+    </div>
+
+    <img
+      class="video-card-image"
+      src="https://img.youtube.com/vi/-d-5fiWAAmA/hqdefault.jpg"
+      alt="Ground report on Surat's deep-sea industrial waste pipeline">
+
+  </a>
+
+
+  <a class="video-card"
      href="https://www.youtube.com/watch?v=7XAlBSOIV2w"
      target="_blank"
      rel="noopener">
