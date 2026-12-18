@@ -148,7 +148,7 @@ nav_order: 2
 
 <div class="work-card">
 
-<img class="work-card-image" src="https://api.microlink.io/?url=https://theprint.in/ground-reports/surat-to-pipe-treated-factory-waste-into-sea-to-clean-creeks-fishermen-arent-buying-it/3122529/&embed=image.url" alt="Industrial effluent and fishermen in Surat, Gujarat">
+<img class="work-card-image" src="https://staticprintenglish.theprint.in/wp-content/uploads/2026/12/surat-effluents-pipeline-696x392.jpg?compress=true&quality=80&w=800&dpr=2" alt="Industrial effluent and fishermen in Surat, Gujarat">
 
 <div class="work-card-content">
 
@@ -168,7 +168,7 @@ Gujarat plans the Rs 5,500-crore Surat Cluster Deep Sea Project to pipe 650 mill
 
 <div class="work-card">
 
-<img class="work-card-image" src="https://api.microlink.io/?url=https://theprint.in/ground-reports/how-shahjahanpur-brought-down-stubble-burning-fires/3093251/&embed=image.url" alt="Farmers harvesting crop in Shahjahanpur">
+<img class="work-card-image" src="https://staticprintenglish.theprint.in/wp-content/uploads/2026/11/Parali-696x392.png?compress=true&quality=80&w=800&dpr=2" alt="Farmers harvesting crop in Shahjahanpur">
 
 <div class="work-card-content">
 
@@ -294,7 +294,7 @@ Wildlife experts are asking how many deer can an urban park sustain before conse
 
 <div class="work-card">
 
-<img class="work-card-image" src="https://api.microlink.io/?url=https://theprint.in/feature/prakash-matada-golden-langurs-assam/3129843/&embed=image.url" alt="Prakash Matada and golden langurs in Assam">
+<img class="work-card-image" src="https://staticprintenglish.theprint.in/wp-content/uploads/2026/12/3602-2-scaled-e1797531343792-696x392.jpg?compress=true&quality=80&w=800&dpr=2" alt="Prakash Matada and golden langurs in Assam">
 
 <div class="work-card-content">
 
