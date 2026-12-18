@@ -148,6 +148,26 @@ nav_order: 2
 
 <div class="work-card">
 
+<img class="work-card-image" src="https://api.microlink.io/?url=https://theprint.in/ground-reports/surat-to-pipe-treated-factory-waste-into-sea-to-clean-creeks-fishermen-arent-buying-it/3122529/&embed=image.url" alt="Industrial effluent and fishermen in Surat, Gujarat">
+
+<div class="work-card-content">
+
+<div class="work-card-category">Ground Report</div>
+
+<h3>Surat to pipe treated factory waste into sea to clean creeks. Fishermen aren’t buying it</h3>
+
+<p class="work-card-description">
+Gujarat plans the Rs 5,500-crore Surat Cluster Deep Sea Project to pipe 650 million litres of treated industrial wastewater a day into the Arabian Sea—but local fishermen remain skeptical.
+</p>
+
+<a class="read-link" href="https://theprint.in/ground-reports/surat-to-pipe-treated-factory-waste-into-sea-to-clean-creeks-fishermen-arent-buying-it/3122529/" target="_blank">Read here →</a>
+
+</div>
+</div>
+
+
+<div class="work-card">
+
 <img class="work-card-image" src="https://api.microlink.io/?url=https://theprint.in/ground-reports/how-shahjahanpur-brought-down-stubble-burning-fires/3093251/&embed=image.url" alt="Farmers harvesting crop in Shahjahanpur">
 
 <div class="work-card-content">
@@ -271,6 +291,26 @@ Wildlife experts are asking how many deer can an urban park sustain before conse
 <h2 class="work-section-title">Profiles &amp; Features</h2>
 
 <div class="work-grid">
+
+<div class="work-card">
+
+<img class="work-card-image" src="https://api.microlink.io/?url=https://theprint.in/feature/prakash-matada-golden-langurs-assam/3129843/&embed=image.url" alt="Prakash Matada and golden langurs in Assam">
+
+<div class="work-card-content">
+
+<div class="work-card-category">Feature</div>
+
+<h3>Prakash Matada &amp; Assam’s golden langurs</h3>
+
+<p class="work-card-description">
+A feature on Prakash Matada’s work with golden langurs in Assam.
+</p>
+
+<a class="read-link" href="https://theprint.in/feature/prakash-matada-golden-langurs-assam/3129843/" target="_blank">Read here →</a>
+
+</div>
+</div>
+
 
 <div class="work-card">
 
@@ -609,4 +649,9 @@ What an ancient banyan can reveal about its changing environment.
 Research into the overlooked role of rare bacteria in ocean ecosystems.
 </p>
 
-<a class="read-link" href="
+<a class="read-link" href="https://theprint.in/science/iit-madras-researchers-have-found-why-the-oceans-rare-bacteria-can-t-be-ignored/3017533/" target="_blank">Read here →</a>
+
+</div>
+</div>
+
+</div>
